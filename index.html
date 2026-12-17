@@ -2924,7 +2924,7 @@
             <h2>SOP: VSCS GAREX 300 - MENAMBAH RADIO IP</h2>
             <div class="isi-dokumen">
 			<h3>A. Setting pada radio</h3>
-				<li><strong> RADIO PAE T6TV DAN T6RV </strong></li>
+				<h5><li><strong> RADIO PAE T6TV DAN T6RV </strong></li></h5>
 				<p> Untuk Radio PAE T6TV dan T6RV untuk mengatur IP Address dilakukan secara lokal pada Radio </p>
 				<ol>
 					<p>1. Masuk ke Menu Settings &rarr; Pilih LAN 1, LAN 2 atau LAN3</p>
@@ -2960,6 +2960,36 @@
                     </div>
 			</ul>
 
+			<h5><li><strong> RADIO PAE T6T, T6R dan T6TR </strong></li></h5>
+				
+				<p>Persiapan Tools</p>
+				<ol>
+					<li>Kabel VFP</li>
+					<li>Kabel Serial to USB (ATEN)</li>
+				</ol>
+				<p>Langkah-Langkah</p>
+				<ol>
+					<li>Settings IP Address, Subnet Mask dan Gateway pada Front Panel Radio PAE</li>
+					<li>Colokan kabel Serial to USB ATEN ke Laptop yang sudah tersintall aplikasi <em>><strong>Virtual Front Panel (PArk Air T6 VoIP Configuration)</strong></em</li>
+					<li>Colokan kabel Serial ATEN ke Kabel VFP dan colokkan ke port Microphone atau Hand Mic radio PAE</li>
+					<li>Buka <strong>Device Manager</strong> untuk melihat COM Port yang digunakan</li>
+					<li>Buka Aplikasi <em>><strong>Virtual Front Panel (PArk Air T6 VoIP Configuration)</strong></em></li>
+					<li>Pilih Serial Port &rarr; Pilih Sesuai COM Port pada Device Manager</li>
+					<li>Pilih Radio kemudian <strong>Retrieve</strong>, Maka akan muncul parameter pada <strong>VoIP Settings</strong></li>
+				</ol>
+				<ol>
+					<li>Lakukan Perubahan pada beberapa parameter berikut dan dipastikan sama dengan parameter pada settingan di TMCS</li>
+					<div class="foto-sop-container">
+                      <img src="voip_pae1.JPG" class="foto-sop">
+                    </div>
+					<div class="foto-sop-container">
+                      <img src="voip_pae.JPG" class="foto-sop">
+                    </div>
+					<li><code>SIP Port = 5060 </code></li>
+					<li><code>Own URI = pae_t6</code></li>
+					<li><code>Allowed URI 1 = garex300</code></li>
+
+				</ol>
 			<h3>B. Settingan pada TMCS</h3>
 			<p>1. Copy dahulu configuration eksisting sebagai backup.</p>
 				<div class="foto-sop-container">
