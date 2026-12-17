@@ -2608,7 +2608,7 @@
 			</ol>
 <h3>Instalasi RustDesk pada PC CID</h3>
 		<ol>
-			<li> Masuk ke user CID, <strong> Contoh : cid-004</strong>, Tekan <em><strong>CTRL + Fn + Alt + F1, F2, F3 atau F4</strong></em> </li>
+			<li> Pindah ke user CID, <strong> Contoh : cid-004</strong>, Tekan <em><strong>CTRL + Fn + Alt + F1, F2, F3 atau F4</strong></em> </li>
 			<li> Maka Akan masuk ke Pilihan menu <strong>kiosk</strong> atau <strong>cid-004</strong></li>
 			<li>Masuk menggunakan user <strong>cid-004</strong> password sama <strong>cid-004</strong></li>
 			<li>Setelah Masuk buka Browser dan cari installer <strong>RustDesk</strong> dengan extention <code>.deb</code></li>
@@ -2633,6 +2633,16 @@
 			<pre class="code-box"><code>Email = teknikbpn07@gmail.com
 			Password = Sepinggan123*</code></pre>
 			<li>Sesuaikan ID Remote yang akan diremote dan pastikan koneksi AirNav.Net tidak memblokir jaringan internet</li>
+			<li>Pindah ke user <strong>kiosk</strong>, Tekan <em><strong>CTRL + Fn + Alt + F1, F2, F3 atau F4</strong></em> </li></li>
+			<li>Saat menggunakan user <strong>kiosk</strong> Maka aplikasi CID akan otomatis terbuka dan tidak bisa dilakukan apa-apa pada tampilan CID</li>
+			<li>Untuk mengeluarkan Aplikasi CID pada user Kiosk maka tekan shorcut berikut</li>
+			<pre class="code-box"><code>Fn + F9 = Menjadikan Aplikasi CID sebagai Menu Priview
+			Fn + Page Down = Menjadikan aplikasi CID menjadi Minimize</code></pre>
+			<li>Buka RuskDesk agar tampilan CID dan RuskDesk menjadi 1 Display</li>
+			<li>Jika ingin menjalankan manual Aplikasi CID di user <strong>cid</strong>, maka lakukan langkah berikut</li>
+			<pre class="code-box"><code>cd /home/kiosk/bin
+				./kiosk-run.sh </code></pre>
+			<li>Maka otomatis CID akan terbuka</li>
 		</ol>
 			</div> 
 			<button class="btn-kembali" onclick="kembaliKeHalaman()">← Kembali ke Menu SOP</button>
