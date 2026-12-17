@@ -2605,6 +2605,31 @@
                           <img src="cid3.JPG" class="foto-sop">
                         </div>
 			</ol>
+<h3>Instalasi RustDesk pada PC CID</h3>
+		<ol>
+			<li> Masuk ke user CID, <strong> Contoh : cid-004</strong>, Tekan <em><strong>CTRL + Fn + Alt + F1, F2, F3 atau F4</strong></em> </li>
+			<li> Maka Akan masuk ke Pilihan menu <strong>kiosk</strong> atau <strong>cid-004</strong></li>
+			<li>Masuk menggunakan user cid-004 password sama <strong>cid-004</strong></li>
+			<li>Setelah Masuk buka Browser dan cari installer <strong>RustDesk</strong> dengan extention <code>.deb</code></li>
+			<li>Setelah di download pastikan directory installer berada di directory <strong>Downloads</strong></li>
+			<li>Setelah itu buka terminal dengan menekan <code>CTRL + Alt + T</code></li>
+			<li>masuk ke directory <strong>Downloads</strong> dengan perintah <code>cd ~/Downloads</code></li>
+			<li>Disitu akan terdapat installer <strong>Rustdesk*.deb</strong></li>
+			<li>Lakukan install Rustdesk dengan command</li>
+			<pre class="code-box"><code>sudo apt install ruskdesk*.deb (Sesuai Nama Installer yang di Download)</code></pre>
+			<div class="foto-sop-container">
+                          <img src="cid4.JPG" class="foto-sop">
+                        </div>
+			<li>Tunggu sampai proses intalasi selesai dan <strong>RuskDesk</strong> akan otomatios muncul pada Dekstop</li>
+			<li>Jika Rusk Desk tidak muncul, maka ketik <code>ruskdesk</code> di terimal maka akan otomatis akan terbuka</li>
+			<li>Sesuaikan ID Remote yang akan diremote</li>
+			<li> Untuk memunculkan Ruskdesk di dekstop maka lakukan command</li>
+			<pre class="code-box"><code>cp /usr/share/applications/ruskdesk.desktop ~/Desktop
+			chmod +x ~/Desktop/ruskdesk.desktop</code></pre>
+			<li>Pada ikon RuskDesk di desktop akan berstatus merah dengan tanda <strong>x</strong></li>
+			<li>Klik Kanan lalu pilih <strong>Allow Launching</strong></li>
+			<li>RuskDesk telah muncul di Desktop dan langsung bisa digunakan</li>
+		</ol>
 			</div> 
 			<button class="btn-kembali" onclick="kembaliKeHalaman()">← Kembali ke Menu SOP</button>
 		</div>
