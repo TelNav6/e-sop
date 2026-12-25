@@ -180,6 +180,7 @@
 					<button class="btn-sub" onclick="pindahKeHalaman('rinci-sop-adams')">KONFIGURASI ADAMS </button>
 					<button class="btn-sub" onclick="pindahKeHalaman('rinci-sop-addradio')">MENAMBAH FREQUENCY RADIO</button>
 					<button class="btn-sub" onclick="pindahKeHalaman('rinci-sop-rebootvcms')">REBOOT VCMS SERVER</button>
+					<button class="btn-sub" onclick="pindahKeHalaman('rinci-sop-maint')">TRANSMITTER CWP STATUS MAINTENANCE</button>
 				</div>
 				<button class="btn-kembali" onclick="kembaliKeHalaman()">← Kembali ke Merk Alat</button>
 				</div>
@@ -338,7 +339,7 @@
 					</div>
 
 		<div id="rinci-sop-rebootvcms" class="tab-alat dokumen-sop">
-					<h2>SOP REBOOT VCMS VCMS SERVER HF RDARA</h2>
+					<h2>SOP REBOOT VCMS SERVER HF RDARA</h2>
 					<div class="isi-dokumen">
 					<ol>
 						<li>Siapkan Laptop dan Kabel LAN </li>
@@ -371,8 +372,34 @@
 					</div>
 						<button class="btn-kembali" onclick="kembaliKeHalaman()">← Kembali ke List SOP</button>
 					</div>	
-			
-		
+
+
+		<div id="rinci-sop-maint" class="tab-alat dokumen-sop">
+					<h2>SOP TRANSMITTER CWP STATUS MAINTENANCE</h2>
+					<div class="isi-dokumen">
+					<ol>
+						<li>Siapkan Laptop dan Kabel LAN </li>
+						<li>Atur Laptop di IP <code>172.18.20.x </code>(diluar IP yang digunakan)</li>
+						<li>Buka browser, masuk ke IP VCMS (<code>172.18.20.18</code>) 
+							<br>User : <code>admin</code> | Password : <code>99admin11</code></li>
+						<div class="foto-sop-container">
+									<img src="cwpmaint1.jpg" class="foto-sop">
+								</div>
+						<li>Misalkan status pada gambar diatas adalah Ba_Jakarta Berarti antara <code> Ba_TX3 dan Ba_TX4</code> berstatus Maintenance pada CWP<li>
+						<li>Pilih &#8594; <strong>SYSTEM</strong> &#8594; <strong>VCS USERS</strong> &#8594; Hapus Filter dan Cari Ba_TX3 atau Ba_TX4</li>
+						<li>Pastikan Pada Tab Main di bagian atas tulisan <code>+remove radio resource maintence</code></li>
+						<div class="foto-sop-container">
+									<img src="cwpmaint2.jpg" class="foto-sop">
+								</div>
+						<li>Jika terdapat tulisan itu maka klik <code>+remove radio resource maintence</code> sampai menjadi <code>+set radio resorce maintenance</code></li>
+						<div class="foto-sop-container">
+									<img src="cwpmaint3.jpg" class="foto-sop">
+								</div>
+						<li>Tunggu sampai sekitar 5 menit dan buka kembali CWP</li>
+						<li>Maka status <strong>MAINTENCE</strong> pada CWP Akan hilang</li>
+					</div>
+						<button class="btn-kembali" onclick="kembaliKeHalaman()">← Kembali ke List SOP</button>
+					</div>	
 		
 		<div id="halaman-merk-recorder" class="tab-alat">
             <h2>SUB-FACILITY : VOICE RECORDER</h2>
