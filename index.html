@@ -179,6 +179,7 @@
 					<button class="btn-sub" onclick="pindahKeHalaman('rinci-sop-addntp')">MENAMBAH SOURCE NTP PADA CWP </button>
 					<button class="btn-sub" onclick="pindahKeHalaman('rinci-sop-adams')">KONFIGURASI ADAMS </button>
 					<button class="btn-sub" onclick="pindahKeHalaman('rinci-sop-addradio')">MENAMBAH FREQUENCY RADIO</button>
+					<button class="btn-sub" onclick="pindahKeHalaman('rinci-sop-rebootvcms')">REBOOT VCMS SERVER</button>
 				</div>
 				<button class="btn-kembali" onclick="kembaliKeHalaman()">← Kembali ke Merk Alat</button>
 				</div>
@@ -335,7 +336,41 @@
 					</div>
 						<button class="btn-kembali" onclick="kembaliKeHalaman()">← Kembali ke List SOP</button>
 					</div>
-					
+
+		<div id="rinci-sop-rebootvcms" class="tab-alat dokumen-sop">
+					<h2>SOP REBOOT VCMS VCMS SERVER HF RDARA</h2>
+					<div class="isi-dokumen">
+					<ol>
+						<li>Siapkan Laptop dan Kabel LAN </li>
+						<li>Atur Laptop di IP <code>172.18.20.x </code>(diluar IP yang digunakan)</li>
+						<li>Buka browser, masuk ke IP VCMS (<code>172.18.20.18</code>) 
+							<br>User : <code>admin</code> | Password : <code>99admin11</code></li>
+						<li>Pilih &#8594; MONITORING &#8594; Equipments &#8594; Commands </li>
+						<div class="foto-sop-container">
+									<img src="rebootvcms1.PNG" class="foto-sop">
+								</div>
+						<div class="foto-sop-container">
+									<img src="rebootvcms2.PNG" class="foto-sop">
+								</div>
+						<div class="foto-sop-container">
+									<img src="rebootvcms3.PNG" class="foto-sop">
+								</div>
+
+						<li>Muncul Form Cammand Selection</li>
+						<li>Pada kolom Command, Pilih Reboot</li>
+						<div class="foto-sop-container">
+									<img src="rebootvcms4.PNG" class="foto-sop">
+								</div>
+						<li>Pada kolom Equipment Type &#8594; Checklist pada <strong>“Server”</strong> dan <strong>“Database”</strong></li>
+						<li>Pada Kolom Equipments &#8594; Checklist pada <code>DB_Balikpapan/172.18.20.19/MASTER</code></li>
+						<li>Buka CMD untuk memonitoring proses reboot.</li>
+						<div class="foto-sop-container">
+									<img src="rebootvcms5.PNG" class="foto-sop">
+								</div>
+					</ol>
+					</div>
+						<button class="btn-kembali" onclick="kembaliKeHalaman()">← Kembali ke List SOP</button>
+					</div>	
 			
 		
 		
@@ -1855,7 +1890,7 @@
                 <p>2. Open Terminal <code>(Alt+F5)</code></p>
                 <p>3. Ketik command</p>
                 <pre><code>#ssh dbm -l root -X</code></pre>
-                <pre><code>#cd /toolbox /CONFIG</code></pre>
+                <pre><code>#cd /toolbox/CONFIG</code></pre>
                 <pre><code>#./TOOLBOX.exe</code></pre>
                 <p>4. Akan muncul tampilan aplikasi <strong>TOOLBOX</strong> pada display</p>
 
