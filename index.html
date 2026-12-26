@@ -276,12 +276,11 @@
 						<h2>SOP KONFIGURASI ADAMS</h2>
 						<div class="isi-dokumen">
 							<ol class="sop-list">
-								<li>Siapkan laptop yang sudah terinstal aplikasi ADAM/APAX Utility dan kabel lan</li>
-								<li>Hubungkan laptop ke switch hub di atas radio server rack 1 dengan kabel lan</li>
-								<li>Ubah kabel jumper dari relay yang terhubung ke ADAM. Misal dari port RL 0+ dan RL 0-, dipindah ke RL 3+ dan RL 3-</li>
-								<li>Buka aplikasi ADAM/APAX Utility, pilih tool &ndash; scan device, maka akan terdeteksi tipe ADAM yang terhubung (ADAM 6066)
-									<p><br><em>RL 3+ dan RL 3-</em></p>
-									
+								<li>Siapkan laptop yang sudah terinstal aplikasi ADAM/APAX Utility dan kabel LAN</li>
+								<li>Hubungkan laptop ke switch hub di atas radio server rack 1 dengan kabel LAN</li>
+								<li>Ubah kabel jumper dari relay yang terhubung ke ADAM. Misal dari port RL 1+ dan RL 1-, dipindah ke RL 5+ dan RL 5-</li>
+								<li>Buka aplikasi ADAM/APAX Utility, Pilih Ethernet dan Klik Tool &ndash; Scan Device, Maka akan terdeteksi tipe ADAM yang terhubung (ADAM 6066)
+									<p><br><em>RL 5+ dan RL 5-</em></p>
 									<div class="foto-sop-container">
 									<img src="adams1.jpg" class="foto-sop">
 								</div>
@@ -290,13 +289,16 @@
 								<div class="foto-sop-container">
 									<img src="adams2.JPG" class="foto-sop">
 								</div>
-								<li>Pilih DO 3 (karena pada device ADAM dipindah ke Port RL 3+ dan RL 3-), apabila DO 3 di klik maka relay akan bekerja, pindah ke radio yang standby.</li>
+								<li>Pilih DO 5 (karena pada device ADAM dipindah ke Port RL 5+ dan RL 5-), apabila DO 5 di klik maka relay akan bekerja, pindah ke radio yang standby.</li>
 								<li>Buka browser, masuk ke IP VCMS (<code>172.18.20.18</code>) untuk melakukan konfigurasi port ADAM (SCADA)
 									<br>User : <code>admin</code> | Password : <code>99admin11</code>
 								</li>
+								<div class="foto-sop-container">
+									<img src="adams5.JPG" class="foto-sop">
+								</div>
 								<li>Masuk ke menu Position Map &ndash; Coverage Group</li>
 								<div class="foto-sop-container">
-									<img src="adam2.JPG" class="foto-sop">
+									<img src="adams6.JPG" class="foto-sop">
 								</div>
 								<li>Pilih Ba_TX1_High, maka akan muncul tampilan seperti berikut. Pilih Scada Port Out dan pilih SB9/3 (karena ADAM pada port RL 3+ dan RL 3-)</li>
 								<div class="foto-sop-container">
